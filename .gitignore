@@ -51,3 +51,7 @@ data/processed/
 # Generated outputs
 outputs/
 logs/
+
+# Allow synthetic VCF fixtures used in automated tests
+!tests/fixtures/
+!tests/fixtures/*.vcf

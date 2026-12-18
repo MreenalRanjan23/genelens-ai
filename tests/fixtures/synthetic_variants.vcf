@@ -1,0 +1,10 @@
+##fileformat=VCFv4.2
+##reference=GRCh38
+##SYNTHETIC_DATA=true
+##FILTER=<ID=q10,Description="Synthetic quality filter example">
+##INFO=<ID=SYNTHETIC,Number=0,Type=Flag,Description="Synthetic teaching record">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SAMPLE_001
+1	1000	.	A	G	60	PASS	SYNTHETIC	GT	0/1
+1	2050	rsSynthetic001	C	T	50	PASS	SYNTHETIC	GT	1/1
+1	3000	.	G	A	20	q10	SYNTHETIC	GT	0/1
